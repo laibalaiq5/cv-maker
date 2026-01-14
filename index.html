@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Builder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+  <h1 class="title">Resume Builder</h1>
+
+  <!-- THEME CONTROLS -->
+  <div class="controls">
+    <select id="themeSelector">
+      <option value="light">Light Theme</option>
+      <option value="dark">Dark Theme</option>
+      <option value="blue">Blue Theme</option>
+    </select>
+    <button onclick="toggleDark()">Toggle Dark Mode</button>
+  </div>
+
+  <div class="container">
+
+    <!-- FORM -->
+    <div class="form">
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="email" id="email" placeholder="Email">
+      <input type="text" id="phone" placeholder="Phone">
+      <textarea id="summary" placeholder="Profile Summary"></textarea>
+      <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+      <textarea id="education" placeholder="Education"></textarea>
+      <textarea id="experience" placeholder="Experience"></textarea>
+
+      <button onclick="window.print()">Download / Print</button>
+    </div>
+
+    <!-- RESUME -->
+    <div class="resume" id="resume">
+      <h2 id="r-name">Your Name</h2>
+      <p id="r-contact">Email | Phone</p>
+
+      <h3>Profile</h3>
+      <p id="r-summary"></p>
+
+      <h3>Skills</h3>
+      <ul id="r-skills"></ul>
+
+      <h3>Education</h3>
+      <p id="r-education"></p>
+
+      <h3>Experience</h3>
+      <p id="r-experience"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
